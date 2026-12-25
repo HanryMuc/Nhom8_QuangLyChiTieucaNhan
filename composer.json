@@ -1,0 +1,9 @@
+{
+  "name": "nhom8/personal-finance-tracker",
+  "description": "Personal Finance Tracker - Nhóm 8",
+  "require": {
+    "php": ">=8.1",
+    "phpoffice/phpspreadsheet": "^2.0",
+    "dompdf/dompdf": "^3.1"
+  }
+}
